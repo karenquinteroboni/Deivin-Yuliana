@@ -9,7 +9,7 @@ window.CONFIG = {
   // URL de la aplicación web de Google Apps Script (ver README.md, paso 2).
   // Mientras esté vacía, la invitación funciona en MODO PRUEBA: no escribe en el Excel
   // y solo reconoce el código de ejemplo  ?i=demo
-  rsvpEndpoint: "",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbyEP3vjEVSbQYV1AerYt1CkZUy3zckV46dbdPC6aTF1liUvfdp9ozBf8lQ4MLauzLjL/exec",
 
   // Enlace de la carpeta/álbum compartido donde los invitados suben fotos.
   // Al llenarlo aparece la sección "Comparte tus fotos" (y el QR, ver tools/make_qr.py).
